@@ -3,7 +3,7 @@ import { useInView } from 'framer-motion';
 
 export const useScrollReveal = (threshold = 0.1) => {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: `-${Math.round(threshold * 100)}px` });
+  const isInView = useInView(ref, { once: true, margin: `-${Math.round(threshold * 100)}px` as any });
   return { ref, isInView };
 };
 

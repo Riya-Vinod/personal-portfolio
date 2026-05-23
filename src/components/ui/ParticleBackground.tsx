@@ -15,7 +15,7 @@ const COLORS = ['#00f5ff', '#8b5cf6', '#0ea5e9', '#f0abfc'];
 const ParticleBackground: React.FC = () => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const particlesRef = useRef<Particle[]>([]);
-  const animRef = useRef<number>();
+  const animRef = useRef<number>(0);
   const mouseRef = useRef({ x: -1000, y: -1000 });
 
   useEffect(() => {

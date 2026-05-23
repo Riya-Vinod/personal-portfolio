@@ -8,7 +8,7 @@ const CustomCursor: React.FC = () => {
   const [isClicking, setIsClicking] = useState(false);
   const pos = useRef({ x: 0, y: 0 });
   const ringPos = useRef({ x: 0, y: 0 });
-  const rafRef = useRef<number>();
+  const rafRef = useRef<number>(0);
 
   useEffect(() => {
     const moveCursor = (e: MouseEvent) => {

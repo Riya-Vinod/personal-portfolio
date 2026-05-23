@@ -1,7 +1,7 @@
 import React, { Suspense } from 'react';
 import { motion } from 'framer-motion';
 import { TypeAnimation } from 'react-type-animation';
-import { ArrowDown, Download, Mail, ChevronRight } from 'lucide-react';
+import { ArrowDown, Mail, ChevronRight } from 'lucide-react';
 import HologramGlobe from '../three/HologramGlobe';
 
 const Hero: React.FC = () => {
@@ -22,7 +22,7 @@ const Hero: React.FC = () => {
 
   const itemVariants = {
     hidden: { y: 40, opacity: 0 },
-    visible: { y: 0, opacity: 1, transition: { duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] } },
+    visible: { y: 0, opacity: 1, transition: { duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as [number, number, number, number] } },
   };
 
   return (

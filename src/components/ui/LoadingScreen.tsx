@@ -1,8 +1,8 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const LoadingScreen: React.FC<{ onComplete: () => void }> = ({ onComplete }) => {
-  const progressRef = useRef<HTMLDivElement>(null);
+
 
   useEffect(() => {
     const timer = setTimeout(onComplete, 2800);
@@ -80,7 +80,7 @@ const LoadingScreen: React.FC<{ onComplete: () => void }> = ({ onComplete }) => 
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 0.9, duration: 0.6 }}
             >
-              AI Engineer · GeoAI Researcher
+              AI/ML Engineer · Web Developer
             </motion.p>
           </div>
 
